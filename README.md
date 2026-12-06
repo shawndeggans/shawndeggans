@@ -10,4 +10,4 @@ As a principal solutions architect, I do two things. I design and build systems,
 
 - **Writing:** [shawndeggans.com](https://shawndeggans.com)
 - **Contact:** [LinkedIn](https://www.linkedin.com/in/shawn-deggans/)
-- **Before you reach out:** [Working with me](WORKING_WITH_ME.md)
+- **Before you reach out:** [Working with me](https://shawndeggans.com/working-with-me/)
